@@ -1,6 +1,6 @@
 cask "legato" do
-  version "0.1.2,20261123"
-  sha256 "e027a9ee25d723c9477dbee186759d499b51d972255f23db117e99c2437bbcb5"
+  version "0.1.3,20261201"
+  sha256 "f22f47228ea8cc143b5240d4270906edaacea131530b356ccd185f5d0fd75f24"
 
   url "https://downloads.legato.tv/mac/Legato-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Legato"
